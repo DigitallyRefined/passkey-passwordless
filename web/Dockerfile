@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM node:24.22.3 AS builder
+FROM node:24.23.0 AS builder
 
 WORKDIR /app/build
 COPY . .
